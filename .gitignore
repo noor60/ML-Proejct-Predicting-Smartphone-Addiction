@@ -3,7 +3,6 @@ ml-env/
 .env
 *.md
 .DS_Store
-data/
 outputs/
 src/__pycache__/
 src/eda.py
