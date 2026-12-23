@@ -1,1 +1,13 @@
 ml-env/
+.venv/
+.env
+*.md
+.DS_Store
+data/
+outputs/
+src/__pycache__/
+src/eda.py
+src/eda_extra.py
+*.py
+uv.lock
+pyproject.toml
